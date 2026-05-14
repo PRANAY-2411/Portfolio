@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pranay Kadaverugu — MCA Student, Java & PHP Developer, Open to Opportunities">
+<title>PRANAY — Developer Portfolio</title>
+ <link rel="stylesheet" href="style.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader">
+  <div class="pre-logo">PRANAY</div>
+  <div class="pre-bar-wrap"><div class="pre-bar"></div></div>
+  <div class="pre-text">Initializing portfolio...</div>
+</div>
+
+<!-- Scroll Progress -->
+<div id="progress-bar"></div>
+
+<!-- Custom Cursor -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- Back to Top -->
+<button id="back-top" title="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<!-- ============================================================ NAV -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">PRANAY</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="theme-toggle" id="themeToggle" title="Toggle theme">☀️</button>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" class="mobile-link">About</a>
+  <a href="#skills" class="mobile-link">Skills</a>
+  <a href="#projects" class="mobile-link">Projects</a>
+  <a href="#experience" class="mobile-link">Experience</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+</div>
+
+<!-- ============================================================ HERO -->
+<section id="hero">
+  <canvas id="particle-canvas"></canvas>
+  <div class="orb"></div>
+  <div class="orb"></div>
+  <div class="orb"></div>
+
+<div class="hero-photo-wrap">
+
+      <div class="hero-photo-ring"></div>
+      <div class="hero-photo-ring-inner"></div>
+
+      <!-- YOUR IMAGE -->
+      <img src="pranay.jpeg" alt="Pranay" class="hero-photo">
+
+      <div class="hero-photo-dot"></div>
+    </div>
+
+  <div class="hero-eyebrow">— MCA Student &amp; Aspiring Software Developer —</div>
+  <div class="hero-name">PRANAY K</div>
+
+  <div class="hero-title-wrap">
+    <div class="hero-title">
+      <span id="typed-text"></span><span class="typing-cursor"></span>
+	
+    </div>
+  </div>
+  <p class="hero-desc">
+    I'm a passionate MCA student from Siddipet, Telangana — building practical solutions with Java, PHP, and web technologies. I thrive on turning ideas into working software and solving problems one algorithm at a time.
+  </p>
+  <div class="hero-cta">
+    <a href="#projects" class="btn btn-primary">View Work ↓</a>
+    <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+  </div>
+
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+<!-- SOCIAL SIDEBAR -->
+
+<div class="social-sidebar">
+
+    <a href="https://www.linkedin.com/in/pranay-kadaverugu/" target="_blank">
+        <i class="fab fa-linkedin"></i>
+        <span>LinkedIn</span>
+    </a>
+
+    <a href="https://github.com/PRANAY-2411" target="_blank">
+        <i class="fab fa-github"></i>
+        <span>GitHub</span>
+    </a>
+
+    <a href="https://leetcode.com/u/Pranay_2411/" target="_blank">
+        <i class="fas fa-code"></i>
+        <span>LeetCode</span>
+    </a>
+
+    <a href="https://www.hackerrank.com/profile/pranayprokadave1" target="_blank">
+        <i class="fab fa-hackerrank"></i>
+        <span>HackerRank</span>
+    </a>
+
+    
+</div>
+<!-- ============================================================ ABOUT -->
+<section id="about">
+  <div class="orb" style="width:350px;height:350px;top:10%;right:-5%;background:rgba(0,200,255,0.08);animation-duration:16s;"></div>
+  <div class="section-label">01 — Who I Am</div>
+  <div class="section-title"><span class="grad">ABOUT</span> ME</div>
+
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>I'm Pranay Kadaverugu, an MCA student at Chaitanya Bharathi Institute of Technology (graduating 2027), passionate about building real-world software with Java, PHP, and web technologies. I scored 75% in my BSc (MPCs) from Osmania University and have been coding ever since.</p>
+      <p>I enjoy tackling algorithmic challenges — I've solved 100+ problems on LeetCode — and I love seeing how clean logic translates into products that actually help people, like the Grocery Management System I built from scratch.</p>
+      <p>I'm seeking an opportunity where I can contribute, grow, and apply both my technical skills and leadership qualities in a professional environment.</p>
+
+      <div class="about-stats">
+        <div class="stat-card reveal">
+          <div class="stat-num">100+</div>
+          <div class="stat-label">LeetCode Problems</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Projects Shipped</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num">88%</div>
+          <div class="stat-label">SSC Score</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num">2027</div>
+          <div class="stat-label">MCA Graduation</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-card reveal" id="tiltCard1">
+      <div class="about-avatar">PK</div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">2025 – 2027</div>
+          <div class="timeline-role">MCA — Master of Computer Applications</div>
+          <div class="timeline-company">Chaitanya Bharathi Institute of Technology</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2022 – 2025</div>
+          <div class="timeline-role">BSc (MPCs) — 75%</div>
+          <div class="timeline-company">Government Degree College · Osmania University</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2019 – 2021</div>
+          <div class="timeline-role">Intermediate (MPC) — 80%</div>
+          <div class="timeline-company">SR Junior College</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2019</div>
+          <div class="timeline-role">SSC — 88%</div>
+          <div class="timeline-company">Siddhartha Concept School · Siddipet</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ SKILLS -->
+<section id="skills">
+  <div class="section-label">02 — What I Do</div>
+  <div class="section-title">CORE <span class="grad">SKILLS</span></div>
+
+  <div class="skills-grid">
+    <div class="skill-category cat-blue reveal">
+      <div class="skill-cat-title">Languages</div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">Java</span><span class="skill-pct">85%</span></div>
+        <div class="skill-track"><div class="skill-fill blue" data-pct="85"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">PHP</span><span class="skill-pct">78%</span></div>
+        <div class="skill-track"><div class="skill-fill blue" data-pct="78"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">C</span><span class="skill-pct">72%</span></div>
+        <div class="skill-track"><div class="skill-fill blue" data-pct="72"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">DSA (LeetCode)</span><span class="skill-pct">80%</span></div>
+        <div class="skill-track"><div class="skill-fill blue" data-pct="80"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-category cat-green reveal">
+      <div class="skill-cat-title">Web Technologies</div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">HTML5</span><span class="skill-pct">90%</span></div>
+        <div class="skill-track"><div class="skill-fill green" data-pct="90"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">CSS3</span><span class="skill-pct">85%</span></div>
+        <div class="skill-track"><div class="skill-fill green" data-pct="85"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">Bootstrap 5</span><span class="skill-pct">82%</span></div>
+        <div class="skill-track"><div class="skill-fill green" data-pct="82"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">JavaScript</span><span class="skill-pct">70%</span></div>
+        <div class="skill-track"><div class="skill-fill green" data-pct="70"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-category cat-amber reveal">
+      <div class="skill-cat-title">Database & Tools</div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">MySQL</span><span class="skill-pct">80%</span></div>
+        <div class="skill-track"><div class="skill-fill amber" data-pct="80"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">XAMPP</span><span class="skill-pct">78%</span></div>
+        <div class="skill-track"><div class="skill-fill amber" data-pct="78"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">Git / GitHub</span><span class="skill-pct">70%</span></div>
+        <div class="skill-track"><div class="skill-fill amber" data-pct="70"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">OOP Concepts</span><span class="skill-pct">85%</span></div>
+        <div class="skill-track"><div class="skill-fill amber" data-pct="85"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-category cat-violet reveal">
+      <div class="skill-cat-title">Soft Skills</div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">Leadership</span><span class="skill-pct">88%</span></div>
+        <div class="skill-track"><div class="skill-fill violet" data-pct="88"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">Quick Learning</span><span class="skill-pct">95%</span></div>
+        <div class="skill-track"><div class="skill-fill violet" data-pct="95"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">Problem Solving</span><span class="skill-pct">85%</span></div>
+        <div class="skill-track"><div class="skill-fill violet" data-pct="85"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-info"><span class="skill-name">Adaptability</span><span class="skill-pct">92%</span></div>
+        <div class="skill-track"><div class="skill-fill violet" data-pct="92"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tech-icons reveal">
+    <div class="tech-badge"><span class="tech-icon">☕</span>Java</div>
+    <div class="tech-badge"><span class="tech-icon">🐘</span>PHP</div>
+    <div class="tech-badge"><span class="tech-icon">🔵</span>C</div>
+    <div class="tech-badge"><span class="tech-icon">🌐</span>HTML5</div>
+    <div class="tech-badge"><span class="tech-icon">🎨</span>CSS3</div>
+    <div class="tech-badge"><span class="tech-icon">🅱️</span>Bootstrap 5</div>
+    <div class="tech-badge"><span class="tech-icon">🗄️</span>MySQL</div>
+    <div class="tech-badge"><span class="tech-icon">🛠️</span>XAMPP</div>
+    <div class="tech-badge"><span class="tech-icon">⌥</span>GitHub</div>
+    <div class="tech-badge"><span class="tech-icon">🧩</span>OOP</div>
+    <div class="tech-badge"><span class="tech-icon">🧠</span>DSA</div>
+    <div class="tech-badge"><span class="tech-icon">📊</span>LeetCode</div>
+  </div>
+</section>
+
+<!-- ============================================================ PROJECTS -->
+<section id="projects">
+  <div class="section-label">03 — What I've Built</div>
+  <div class="section-title">FEATURED <span class="grad">PROJECTS</span></div>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="java">Java</button>
+    <button class="filter-btn" data-filter="web">Web</button>
+    <button class="filter-btn" data-filter="php">PHP</button>
+  </div>
+
+  <div class="projects-grid">
+
+    <div class="project-card reveal" data-category="java" id="tiltCard2">
+      <div class="project-thumb">
+        <div class="project-thumb-bg" style="background:linear-gradient(135deg,#001820,#001a3a)">📅</div>
+        <div class="project-overlay">
+          <a href="#" class="btn btn-ghost" style="padding:10px 20px;font-size:0.7rem">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-tags"><span class="tag">Java</span><span class="tag">Logic</span><span class="tag">Algorithms</span></div>
+        <div class="project-name">Find the Day of Any Date</div>
+        <div class="project-desc">
+          A Java-based day-finder tool that implements full date validation, leap year rules, and month/century codes to accurately compute the weekday for any given date. Sharpened core Java and logic-building skills.
+        </div>
+        <div class="project-links">
+          <a href="#" class="proj-link">⌥ GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal" data-category="web php" id="tiltCard3">
+      <div class="project-thumb">
+        <div class="project-thumb-bg" style="background:linear-gradient(135deg,#001a0a,#001020)">🛒</div>
+        <div class="project-overlay">
+          <a href="#" class="btn btn-ghost" style="padding:10px 20px;font-size:0.7rem">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Bootstrap 5</span><span class="tag">HTML/CSS</span></div>
+        <div class="project-name">Grocery Management System</div>
+        <div class="project-desc">
+          A full web-based management system with role-based access for Admins and Employees. Admins manage employee accounts and interface control; Employees handle customers, products (add/edit/delete), suppliers, invoice creation, and bill generation.
+        </div>
+        <div class="project-links">
+          <a href="#" class="proj-link">⌥ GitHub</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================ EXPERIENCE -->
+<section id="experience">
+  <div class="section-label">04 — My Journey</div>
+  <div class="section-title">WORK <span class="grad">EXPERIENCE</span></div>
+
+  <div class="exp-timeline">
+
+    <div class="exp-item">
+      <div class="exp-period">Nov 2024 — Dec 2024</div>
+      <div class="exp-card">
+        <div class="exp-role">Java Programming Intern</div>
+        <div class="exp-company">🚀 CodeBegun · Virtual / Remote</div>
+        <div class="exp-desc">
+          Completed a virtual internship focused on core Java programming concepts and real-world applications. Gained hands-on experience with object-oriented programming, debugging, and building Java-based solutions independently within a professional timeline.
+        </div>
+        <div class="exp-chips">
+          <span class="chip">Java</span><span class="chip">OOP</span><span class="chip">Debugging</span><span class="chip">Problem Solving</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-period">2025 – 2027 (Ongoing)</div>
+      <div class="exp-card">
+        <div class="exp-role">MCA — Master of Computer Applications</div>
+        <div class="exp-company">🎓 Chaitanya Bharathi Institute of Technology · Hyderabad</div>
+        <div class="exp-desc">
+          Pursuing post-graduation with a focus on software engineering, databases, and advanced programming paradigms. Actively working on personal projects and improving DSA skills on LeetCode.
+        </div>
+        <div class="exp-chips">
+          <span class="chip">Java</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Web Dev</span><span class="chip">DSA</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-period">2022 – 2025</div>
+      <div class="exp-card">
+        <div class="exp-role">BSc (Mathematics, Physics, Computer Science) — 75%</div>
+        <div class="exp-company">🎓 Government Degree College · Osmania University</div>
+        <div class="exp-desc">
+          Graduated with a strong foundation in mathematics and computing. Developed an early passion for programming and built my first projects during this period, discovering an enthusiasm for Java and web development.
+        </div>
+        <div class="exp-chips">
+          <span class="chip">Mathematics</span><span class="chip">Physics</span><span class="chip">Computer Science</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-period">2019 – 2021</div>
+      <div class="exp-card">
+        <div class="exp-role">Intermediate (MPC) — 80%</div>
+        <div class="exp-company">🏫 SR Junior College · Siddipet</div>
+        <div class="exp-desc">
+          Completed intermediate education with a focus on Mathematics, Physics, and Chemistry. Scored 80% and built a disciplined academic foundation before entering undergraduate studies.
+        </div>
+        <div class="exp-chips">
+          <span class="chip">Maths</span><span class="chip">Physics</span><span class="chip">Chemistry</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================ CONTACT -->
+<section id="contact">
+  <div class="orb" style="width:400px;height:400px;bottom:-10%;left:-5%;background:rgba(124,58,255,0.1);animation-duration:13s;"></div>
+  <div class="section-label">05 — Let's Connect</div>
+  <div class="section-title">GET IN <span class="grad">TOUCH</span></div>
+
+  <div class="contact-wrap">
+    <div class="contact-info reveal">
+      <h3>Let's Connect & Grow Together</h3>
+      <p>I'm actively looking for internships, junior developer roles, or collaborative projects where I can contribute and keep learning. If you have an opportunity or just want to chat tech — reach out!</p>
+
+      <div class="social-list">
+        <a href="mailto:pranaykadaverugu@gmail.com" class="social-link">
+          <span class="social-icon">✉️</span>pranaykadaverugu@gmail.com
+        </a>
+        <a href="tel:+916303734661" class="social-link">
+          <span class="social-icon">📞</span>+91 63037 34661
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="social-link">
+          <span class="social-icon">💼</span>LinkedIn — Pranay Kadaverugu
+        </a>
+        <a href="https://github.com" target="_blank" class="social-link">
+          <span class="social-icon">⌥</span>GitHub — View My Code
+        </a>
+        <a href="https://leetcode.com" target="_blank" class="social-link">
+          <span class="social-icon">🧠</span>LeetCode — 100+ Problems Solved
+        </a>
+        <a href="#" class="social-link">
+          <span class="social-icon">📍</span>Siddipet, Telangana · Open to Relocation
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-form reveal">
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="fname" placeholder="Jane Smith" autocomplete="off">
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="femail" placeholder="jane@company.com" autocomplete="off">
+      </div>
+      <div class="form-group">
+        <label>Subject</label>
+        <input type="text" id="fsubject" placeholder="Let's collaborate on..." autocomplete="off">
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea id="fmessage" placeholder="Tell me about your project..."></textarea>
+      </div>
+      <button class="btn-submit" id="submitBtn">
+        <span id="submitText">Send Message →</span>
+      </button>
+      <div class="form-success" id="formSuccess">✓ Message sent! I'll reply within 24 hours.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <a href="#hero" class="footer-logo">PRANAY</a>
+    <div class="footer-copy">
+      Crafted with <span>♥</span> by Pranay Kadaverugu · © 2026 · Siddipet, Telangana
+    </div>
+    <div style="font-family:var(--font-mono);font-size:0.65rem;color:var(--text-muted);letter-spacing:0.1em;">
+      MCA @ CBIT · 2027
+    </div>
+  </div>
+</footer>
+  <script src="script.js"></script>
+
+</body>
+</html>
